@@ -1,0 +1,21 @@
+{
+  "functions": [
+    {
+      "name": "main",
+      "instrs": [
+        { "dest": "a", "op": "const", "type": "int", "value": 1 },
+        { "dest": "b", "op": "const", "type": "int", "value": 2 },
+        { "op": "br", "args": ["a"], "labels": ["L1", "L2"] },
+
+        { "label": "L1" },
+        { "op": "br", "args": ["b"], "labels": ["L3", "L2"] },
+
+        { "label": "L2" },
+        { "op": "jmp", "labels": ["L3"] },
+
+        { "label": "L3" },
+        { "op": "ret" }
+      ]
+    }
+  ]
+}

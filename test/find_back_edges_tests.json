@@ -1,0 +1,18 @@
+{
+  "functions": [
+    {
+      "name": "back_edge_test",
+      "args": [],
+      "instrs": [
+        {"label": "loop_start"},
+        {"op": "const", "type": "int", "dest": "i", "value": 0},
+        {"op": "br", "args": ["i"], "labels": ["loop_body", "exit"]},
+        {"label": "loop_body"},
+        {"op": "jmp", "labels": ["loop_start"]},
+        {"label": "exit"},
+        {"op": "ret", "args": []}
+      ]
+    }
+  ]
+}
+

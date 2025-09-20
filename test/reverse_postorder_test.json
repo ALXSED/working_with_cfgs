@@ -1,0 +1,20 @@
+{
+  "functions": [
+    {
+      "name": "rpo_test",
+      "args": [],
+      "instrs": [
+        {"label": "start"},
+        {"op": "const", "type": "int", "dest": "x", "value": 0},
+        {"op": "br", "args": ["x"], "labels": ["L1", "L2"]},
+        {"label": "L1"},
+        {"op": "jmp", "labels": ["end"]},
+        {"label": "L2"},
+        {"op": "jmp", "labels": ["end"]},
+        {"label": "end"},
+        {"op": "ret", "args": []}
+      ]
+    }
+  ]
+}
+
